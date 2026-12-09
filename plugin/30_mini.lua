@@ -27,13 +27,16 @@
 local now, now_if_args, later = Config.now, Config.now_if_args, Config.later
 
 -- Step one ===================================================================
--- Enable 'minischeme' color scheme. It comes with 'mini.nvim' and uses 'mini.hues'.
+-- Enable 'cobalt-foundry' color scheme. It is a 'mini.hues' palette ported from
+-- the Rex theme of the same name (see 'colors/' and the pack it was copied from).
+-- Pick the name that matches Rex's current theme: `:lua =vim.fn.getcompletion('', 'color')`
+-- lists the 41 available ones.
 --
 -- See also:
 -- - `:h mini.nvim-color-schemes` - list of other color schemes
 -- - `:h MiniHues-examples` - how to define highlighting with 'mini.hues'
 -- - 'plugin/40_plugins.lua' honorable mentions - other good color schemes
-now(function() vim.cmd('colorscheme minischeme') end)
+now(function() vim.cmd('colorscheme cobalt-foundry') end)
 
 -- You can try these other 'mini.hues'-based color schemes (uncomment with `gcc`):
 -- now(function() vim.cmd('colorscheme miniwinter') end)
