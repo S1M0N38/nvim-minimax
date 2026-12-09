@@ -11,4 +11,9 @@ My Neovim config: [MiniMax](https://github.com/nvim-mini/MiniMax) with a couple 
 >
 > ```bash
 > alias mvim="NVIM_APPNAME=nvim-minimax nvim"
+> export EDITOR="env NVIM_APPNAME=nvim-minimax nvim"
 > ```
+>
+> The `env` prefix matters: `$EDITOR` is exec'd, not run by a shell, so it needs
+> `env` to set `NVIM_APPNAME` first. With it, `git commit`, `crontab -e` and the
+> like open this config.
